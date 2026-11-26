@@ -1,0 +1,94 @@
+/* =========================================================================
+   Rebwar Restaurant & Kebab — Warm Hospitality, Light Warm Oak & Nature Green
+   ========================================================================= */
+
+:root {
+  --bg-canvas: #faf6f2;
+  --bg-oak: #eae0d5;
+  --bg-oak-hover: #dfd2c3;
+  --border-oak: #d6c7b8;
+  --border-soft: #e4d9cd;
+  --text-espresso: #2c1e18;
+  --text-muted: #6e5a4f;
+  --accent-terracotta: #c85a32;
+  --accent-terracotta-dark: #a84623;
+  --accent-gold: #d4a359;
+  --accent-sage: #2f5233;
+  --accent-olive: #4d7c0f;
+  --accent-brick: #991b1b;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-espresso);
+  font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
+}
+
+/* Custom Warm Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f2ebe3;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbbba8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a89680;
+}
+
+/* Sidebar Active & Hover Polish */
+.oak-sidebar {
+  background-color: var(--bg-oak);
+  border-inline-end: 1px solid var(--border-oak);
+  color: var(--text-espresso);
+}
+
+.sb-nav-btn {
+  transition: all 0.15s ease;
+}
+
+.sb-nav-btn-active {
+  background-color: var(--accent-terracotta);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(200, 90, 50, 0.28);
+}
+
+.sb-nav-btn-idle {
+  color: var(--text-espresso);
+}
+.sb-nav-btn-idle:hover {
+  background-color: var(--bg-oak-hover);
+}
+
+/* 80mm Thermal Receipt & KOT Print Rules */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #print-area, #print-area * {
+    visibility: visible !important;
+  }
+  #print-area {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 80mm !important;
+    max-width: 80mm !important;
+    margin: 0 !important;
+    padding: 3mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+    font-family: 'Courier New', 'Noto Sans Arabic', monospace !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
